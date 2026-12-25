@@ -1,0 +1,36 @@
+# Unity 生成的缓存（不要上传，Unity 会自动重建）
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# 打包输出（可以放到 GitHub Release）
+[Bb]uild/
+[Bb]uilds/
+
+# IDE
+.vs/
+.idea/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity 包
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# 系统文件
+.DS_Store
+Thumbs.db
